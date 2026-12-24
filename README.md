@@ -1,22 +1,26 @@
 # Agent Skills
 
-Three independent skills for keeping short learning notes, reading critically and testing decisions. Install any combination with [skills.sh](https://skills.sh/).
+Five independent skills for capturing knowledge, reviewing decisions and keeping conversations focused. Install any combination with [skills.sh](https://skills.sh/).
 
 | Skill | When to use it | What you get |
 | --- | --- | --- |
 | [article-capture](skills/article-capture/SKILL.md) | Share an article, a link to read or a forwarded post. | The new ideas, any caveats and a list of notes changed. |
 | [learning-capture](skills/learning-capture/SKILL.md) | Study a topic, save a takeaway or explain why you started a personal project. | A short update to your study notes or a project card. |
-| [critical-thinking](skills/critical-thinking/SKILL.md) | Compare options or review a plan. | Assumptions to test, trade-offs and a recommendation. No Knowledge Base required. |
+| [critical-thinking](skills/critical-thinking/SKILL.md) | Compare options or review a plan. | Assumptions to test, trade-offs and a recommendation. |
+| [grill-me-light](skills/grill-me-light/SKILL.md) | Clarify a plan before implementation. | A recommendation and only the questions that could change the decision. |
+| [in-short](skills/in-short/SKILL.md) | Ask for `$in-short` explicitly. | A very brief answer, even at the expense of grammar. |
+
+Only the two capture skills need a Knowledge Base.
 
 ## Install for Codex
 
 ```sh
 npx skills add qwertylangs/agent-skills -g -a codex --copy \
-  --skill article-capture learning-capture critical-thinking
+  --skill article-capture learning-capture critical-thinking grill-me-light in-short
 ```
 
 Omit any names you don't need. The command installs independent copies in your user skills directory.
-To update them later, run `npx skills update -g article-capture learning-capture critical-thinking` with the names you installed.
+To update them later, run `npx skills update -g article-capture learning-capture critical-thinking grill-me-light in-short` with the names you installed.
 
 ## What is a Knowledge Base?
 
