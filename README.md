@@ -1,6 +1,6 @@
 # Agent Skills
 
-Five independent skills for capturing knowledge, reviewing decisions and keeping conversations focused. Install any combination with [skills.sh](https://skills.sh/).
+Six independent skills for capturing knowledge, reviewing decisions, editing text and keeping conversations focused. Install any combination with [skills.sh](https://skills.sh/).
 
 | Skill | When to use it | What you get |
 | --- | --- | --- |
@@ -9,6 +9,9 @@ Five independent skills for capturing knowledge, reviewing decisions and keeping
 | [critical-thinking](skills/critical-thinking/SKILL.md) | Compare options or review a plan. | Assumptions to test, trade-offs and a recommendation. |
 | [grill-me-light](skills/grill-me-light/SKILL.md) | Clarify a plan before implementation. | A recommendation and only the questions that could change the decision. |
 | [in-short](skills/in-short/SKILL.md) | Ask for `$in-short` explicitly. | A very brief answer, even at the expense of grammar. |
+| [unslop](skills/unslop/SKILL.md) | Ask `$unslop` to edit a draft. | A rewrite that cuts filler and keeps your meaning and tone. |
+
+[Unslop](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) comes from Cursor’s pstack plugin under the [MIT license](skills/unslop/LICENSE).
 
 Only the two capture skills need a Knowledge Base.
 
@@ -16,11 +19,11 @@ Only the two capture skills need a Knowledge Base.
 
 ```sh
 npx skills add qwertylangs/agent-skills -g -a codex --copy \
-  --skill article-capture learning-capture critical-thinking grill-me-light in-short
+  --skill article-capture learning-capture critical-thinking grill-me-light in-short unslop
 ```
 
 Omit any names you don't need. The command installs independent copies in your user skills directory.
-To update them later, run `npx skills update -g article-capture learning-capture critical-thinking grill-me-light in-short` with the names you installed.
+To update them later, run `npx skills update -g article-capture learning-capture critical-thinking grill-me-light in-short unslop` with the names you installed.
 
 ## What is a Knowledge Base?
 
