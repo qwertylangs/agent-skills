@@ -1,6 +1,6 @@
 # Agent Skills
 
-Six independent skills for capturing knowledge, reviewing decisions, editing text and keeping conversations focused. Install any combination with [skills.sh](https://skills.sh/).
+Seven independent skills for capturing knowledge, reviewing decisions, editing drafts and resumes, and keeping conversations focused. Install any combination with [skills.sh](https://skills.sh/).
 
 | Skill | When to use it | What you get |
 | --- | --- | --- |
@@ -10,6 +10,7 @@ Six independent skills for capturing knowledge, reviewing decisions, editing tex
 | [grill-me-light](skills/grill-me-light/SKILL.md) | Clarify a plan before implementation. | A recommendation and only the questions that could change the decision. |
 | [in-short](skills/in-short/SKILL.md) | Ask for `$in-short` explicitly. | A very brief answer, even at the expense of grammar. |
 | [unslop](skills/unslop/SKILL.md) | Ask `$unslop` to edit a draft. | A rewrite that cuts filler and keeps your meaning and tone. |
+| [resume-editor](skills/resume-editor/SKILL.md) | Review an engineering CV or tailor it to a role and market. | A comparison with current vacancies, a focused summary and bullets that show your contribution and results. |
 
 [Unslop](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) comes from Cursor’s pstack plugin under the [MIT license](skills/unslop/LICENSE).
 
@@ -19,11 +20,19 @@ Only the two capture skills need a Knowledge Base.
 
 ```sh
 npx skills add qwertylangs/agent-skills -g -a codex --copy \
-  --skill article-capture learning-capture critical-thinking grill-me-light in-short unslop
+  --skill article-capture learning-capture critical-thinking grill-me-light in-short unslop resume-editor
 ```
 
 Omit any names you don't need. The command installs independent copies in your user skills directory.
-To update them later, run `npx skills update -g article-capture learning-capture critical-thinking grill-me-light in-short unslop` with the names you installed.
+To update them later, run `npx skills update -g article-capture learning-capture critical-thinking grill-me-light in-short unslop resume-editor` with the names you installed.
+
+## Try Resume Editor
+
+Attach your CV and, if you have one, a job posting. Try this prompt.
+
+> $resume-editor Tailor my CV for backend engineering roles in Germany. Show which requirements I meet and suggest metrics I can verify.
+
+The skill compares your experience with 3–5 current postings and links to them in the review. It flags gaps and suggests [ways to measure impact](skills/resume-editor/references/metrics.md) when figures are missing. See the [before-and-after examples](skills/resume-editor/references/examples.md).
 
 ## What is a Knowledge Base?
 
@@ -73,7 +82,7 @@ The path guides the agent. Filesystem permissions still control access.
 For a first test, choose a scratch folder and grant write access only where needed.
 The skills do not manage Git or synchronize devices.
 
-## Try it
+## Try the capture skills
 
 1. Ask `$learning-capture Explain precision and recall using five search results.`
    The agent looks for related notes and records a few takeaways and the study date.

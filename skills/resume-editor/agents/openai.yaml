@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume Editor"
+  short_description: "Tailor engineering CVs around ownership and impact"
+  default_prompt: "Use $resume-editor to tailor my engineering CV to this role, show my strongest achievements, and suggest metrics I can verify."
