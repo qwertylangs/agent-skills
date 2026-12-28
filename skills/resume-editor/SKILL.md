@@ -19,12 +19,13 @@ Before reviewing, writing or tailoring CV content, identify the target role, sen
 
 ## CV structure
 
-Keep the name and contact details above these four sections, always in order.
+Keep the name and contact details above the following sections. Give each its own heading in this order.
 
 1. **Summary** — Open with role and specialisation before using “I”. In 2–3 short sentences, highlight the most relevant achievement and the decision or responsibility behind it. Distinguish total experience from time in the speciality. Skip generic traits and stack lists.
 2. **Skills** — Group supported skills under short labels, most relevant first.
 3. **Experience** — List roles newest first. Aim for 3–5 bullets each, fewer if warranted. Introduce the product and its users through the first achievement. Skip project introductions.
-4. **Additional Information** — Include education, languages, certifications and other relevant details as labelled lines. Omit empty fields.
+4. **Education** — List the institution, degree, field of study and dates as provided.
+5. **Additional Information** — Include languages, certifications and other relevant details as labelled lines. Omit empty fields.
 
 ## Write the bullets
 
@@ -36,6 +37,6 @@ Keep units, baselines and scope. Never invent figures, causality or ownership, o
 
 ## Respond
 
-For a full review or rewrite, lead with the recruiter’s takeaway and biggest concern. Highlight key before/after changes and explain cuts briefly. For a rewrite, deliver the four sections without repeating the copy. For a narrow request, answer only that part.
+For a full review or rewrite, lead with the recruiter’s takeaway and biggest concern. Highlight key before/after changes and explain cuts briefly. For a rewrite, follow the CV structure above without repeating the copy. For a narrow request, answer only that part.
 
 Edit files only when asked. Verify saved text, links and layout where available. Flag anything material you could not check.
